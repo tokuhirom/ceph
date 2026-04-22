@@ -76,7 +76,7 @@
     "rxjs": "6.6.3",
     "simplebar-angular": "3.3.0",
     "stream-browserify": "3.0.0",
-    "swagger-ui": "5.3.1",
+    "swagger-ui": "5.32.4",
     "timers-browserify": "2.0.12",
     "tslib": "2.6.2",
     "xml2js": "0.6.2",
